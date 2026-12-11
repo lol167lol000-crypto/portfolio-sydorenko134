@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфоліо</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span>
+        <span>Z1gFrid<small>.dev</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Головна</a></li>
+          <li><a href="#about" class="nav-link">Про мене</a></li>
+          <li><a href="#skills" class="nav-link">Навички</a></li>
+          <li><a href="#projects" class="nav-link">Проєкти</a></li>
+          <li><a href="#contact" class="nav-link">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Перемкнути тему оформлення"
+          title="Змінити тему"
+        >
+          <span class="theme-icon" id="themeIcon" aria-hidden="true">🌙</span>
+          <span class="theme-label" id="themeLabel">Темна</span>
+        </button>
+
+        <button
+          type="button"
+          class="burger-btn"
+          id="burgerBtn"
+          aria-label="Відкрити меню"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">Група 1К-24 • Комп'ютерна інженерія</div>
+          <h1>Сидоренко Єгор</h1>
+          <p class="hero-subtitle">
+            Створюю адаптивні веб-інтерфейси, працюю з комп'ютерними мережами та проєктую
+            рішення на мікроконтролерах.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Мої роботи</a>
+            <a href="#contact" class="btn btn-ghost">Написати мені</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="media-card">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
+              alt="Робоче місце розробника з ноутбуком та кодом на екрані"
+            >
+            <div class="media-caption">
+              <span>Спеціальність F7</span>
+              <strong>Web • Networks • Arduino</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Резюме</span>
+          <h2>Про мене</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card">
+            <h3>Навчання та підхід</h3>
+            <p>
+              Студент групи <strong>1К-24</strong> за спеціальністю <strong>F7 «Комп'ютерна інженерія»</strong>.
+              У веброзробці роблю ставку на семантичну розмітку, чисті CSS-сітки та зручну адаптацію під різні екрани.
+            </p>
+            <p>
+              Маю практичний досвід діагностики ПК, налаштування мереж, роботи з Linux і Windows та прототипування на Arduino.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Ключові етапи</h3>
+            <ul class="timeline-list">
+              <li>
+                <span>2024 — зараз</span>
+                <strong>Навчання за спеціальністю F7</strong>
+                <p>Основи веброзробки, комп'ютерні мережі, адміністрування ОС та алгоритмізація.</p>
+              </li>
+              <li>
+                <span>2026</span>
+                <strong>Навчальна практика</strong>
+                <p>Апаратна діагностика, BIOS/UEFI, обтиск витої пари та аналіз пакетів у Wireshark.</p>
+              </li>
+              <li>
+                <span>2024</span>
+                <strong>Cisco Networking Academy</strong>
+                <p>Курс «Introduction to IoT and Digital Transformation».</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Компетенції</span>
+          <h2>Навички</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-item">
+            <span class="skill-num">01</span>
+            <h3>HTML5 &amp; CSS3</h3>
+            <p>Семантичні теги, Flexbox, CSS Grid, кастомні змінні та адаптивні медіа-запити.</p>
+          </article>
+
+          <article class="card skill-item">
+            <span class="skill-num">02</span>
+            <h3>JavaScript</h3>
+            <p>Маніпуляції з DOM, обробка подій, модальні вікна, перемикання тем і LocalStorage.</p>
+          </article>
+
+          <article class="card skill-item">
+            <span class="skill-num">03</span>
+            <h3>Мережі та залізо</h3>
+            <p>Базова мережева конфігурація, Linux/Windows, схеми та скетчі для Arduino.</p>
+          </article>
+
+          <article class="card skill-item">
+            <span class="skill-num">04</span>
+            <h3>Figma &amp; Git</h3>
+            <p>Перенесення макетів у верстку, робота в VS Code, ведення історії змін у Git.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Портфоліо</span>
+          <h2>Проєкти</h2>
+          <div class="filter-bar" role="group" aria-label="Фільтр проєктів">
+            <button type="button" class="filter-btn is-active" data-filter="all">Усі</button>
+            <button type="button" class="filter-btn" data-filter="web">Web</button>
+            <button type="button" class="filter-btn" data-filter="hardware">Hardware &amp; Мережі</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article
+            class="card project-card"
+            data-category-key="web"
+            data-title="Персональний сайт-портфоліо"
+            data-category="Веб-розробка"
+            data-date="Грудень 2026"
+            data-image="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=900&q=80"
+            data-alt="Макет адаптивного сайту-портфоліо на екрані монітора"
+            data-stack="HTML5, CSS3, JavaScript, Figma"
+            data-description="Адаптивний сайт-резюме, зверстаний за макетом з Figma. Реалізовано перемикач світлої та темної теми зі збереженням у LocalStorage, фільтрацію робіт та модальне вікно з детальним описом проєкту."
+            data-repo="https://github.com/"
+          >
+            <div class="project-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=900&q=80"
+                alt="Макет адаптивного сайту-портфоліо на екрані монітора"
+              >
+            </div>
+            <div class="project-body">
+              <span class="project-meta">HTML • CSS • JS</span>
+              <h3>Персональний сайт-портфоліо</h3>
+              <p>Адаптивна верстка з темою оформлення та модальним вікном опису.</p>
+              <button type="button" class="btn btn-sm btn-primary open-modal-btn">Детальніше</button>
+            </div>
+          </article>
+
+          <article
+            class="card project-card"
+            data-category-key="hardware"
+            data-title="Система контролю доступу на Arduino"
+            data-category="Мікроконтролери"
+            data-date="Листопад 2026"
+            data-image="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&fit=crop&w=900&q=80"
+            data-alt="Електронна плата мікроконтролера з підключеними датчиками"
+            data-stack="C++, Arduino UNO, RFID RC522, Tinkercad"
+            data-description="Модель системи контролю доступу на базі Arduino з RFID-зчитувачем, сервоприводом та індикацією стану. Схема промодельована у Tinkercad та перевірена на тестових сценаріях."
+            data-repo="https://github.com/"
+          >
+            <div class="project-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&fit=crop&w=900&q=80"
+                alt="Електронна плата мікроконтролера з підключеними датчиками"
+              >
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Arduino • C++</span>
+              <h3>RFID-контроль доступу</h3>
+              <p>Схемотехніка та логіка керування доступом на мікроконтролері.</p>
+              <button type="button" class="btn btn-sm btn-primary open-modal-btn">Детальніше</button>
+            </div>
+          </article>
+
+          <article
+            class="card project-card"
+            data-category-key="hardware"
+            data-title="Локальна мережа підприємства"
+            data-category="Комп'ютерні мережі"
+            data-date="Грудень 2026"
+            data-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+            data-alt="Мережеві комутатори та патч-корди у серверній стійці"
+            data-stack="Cisco Packet Tracer, VLAN, DHCP, DNS, Wireshark"
+            data-description="Проєкт локальної мережі з розбивкою на VLAN, налаштуванням адресації, сервісів DHCP/DNS та аналізом мережевого трафіку."
+            data-repo="https://github.com/"
+          >
+            <div class="project-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+                alt="Мережеві комутатори та патч-корди у серверній стійці"
+              >
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Мережі • VLAN</span>
+              <h3>Локальна мережа офісу</h3>
+              <p>Топологія мережі, сегментація трафіку та перевірка пакетів.</p>
+              <button type="button" class="btn btn-sm btn-primary open-modal-btn">Детальніше</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Контакти</span>
+          <h2>Зворотний зв'язок</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info">
+            <h3>Контактні дані</h3>
+            <p>Відкритий до навчальних завдань, проєктів та стажування.</p>
+            <ul class="contact-list">
+              <li><strong>Студент:</strong> Сидоренко Єгор, група 1К-24</li>
+              <li><strong>Локація:</strong> Черкаси, Україна</li>
+              <li><strong>Email:</strong> <a href="mailto:egorsidorenko577@gmail.com">egorsidorenko577@gmail.com</a></li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/Z1gFrid" target="_blank" rel="noopener noreferrer">github.com/Z1gFrid</a></li>
+            </ul>
+          </div>
+
+          <form class="card contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="userName">Ім'я</label>
+              <input type="text" id="userName" name="userName" placeholder="Ваше ім'я" required>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Email</label>
+              <input type="email" id="userEmail" name="userEmail" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="userMessage">Повідомлення</label>
+              <textarea id="userMessage" name="userMessage" rows="4" placeholder="Текст повідомлення..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Надіслати</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Сидоренко Єгор • 1К-24 • SE033</p>
+      <a href="#home" class="back-to-top">Догори ↑</a>
+    </div>
+  </footer>
+
+  <div
+    class="modal-overlay"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-window">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Закрити вікно">&times;</button>
+
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="">
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-meta">
+          <span class="modal-category" id="modalCategory">Категорія</span>
+          <span class="modal-date" id="modalDate">Дата</span>
+        </div>
+
+        <h3 id="modalTitle">Назва проєкту</h3>
+        <p class="modal-description" id="modalDescription">Опис проєкту</p>
+
+        <div class="modal-stack">
+          <strong>Стек:</strong>
+          <span id="modalStack">HTML, CSS, JS</span>
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://github.com/" id="modalRepoLink" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            Репозиторій
+          </a>
+          <button type="button" class="btn btn-ghost" id="modalCloseSecondary">Закрити</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
